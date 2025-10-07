@@ -1,0 +1,44 @@
+[
+  {
+    "outputFileName": "wwwroot/js/app.min.js",
+    "inputFiles": [
+      "wwwroot/js/app.js"
+    ]
+  },
+  {
+    "outputFileName": "wwwroot/js/Book/book.min.js",
+    "inputFiles": [
+      "wwwroot/js/Book/book.js"
+    ]
+  },
+  {
+    "outputFileName": "wwwroot/js/Home/index.min.js",
+    "inputFiles": [
+      "wwwroot/js/Home/index.js"
+    ]
+  },
+  {
+    "outputFileName": "wwwroot/js/Order/Order.min.js",
+    "inputFiles": [
+      "wwwroot/js/Order/Order.js"
+    ]
+  },
+  {
+    "outputFileName": "wwwroot/css/site.min.css",
+    "inputFiles": [
+      "wwwroot/css/site.css"
+    ]
+  },
+  {
+    "outputFileName": "wwwroot/js/Book/addBook.min.js",
+    "inputFiles": [
+      "wwwroot/js/Book/addBook.js"
+    ]
+  },
+  {
+    "outputFileName": "wwwroot/js/grid.min.js",
+    "inputFiles": [
+      "wwwroot/js/grid.js"
+    ]
+  }
+]
